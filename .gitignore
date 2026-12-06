@@ -1,0 +1,29 @@
+# Kunci dan kredensial, jangan sampai ikut ter-commit
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+.env
+.env.*
+credentials
+credentials.csv
+*.credentials
+.aws/
+aws_credentials*
+*secret*
+
+# Berkas bahan lab dari AWS (hak cipta AWS)
+tomcat.zip
+
+# Bukti asli sebelum disamarkan
+_bukti-asli/
+screenshots-asli/
+
+# Sampah sistem dan editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.swp
+*.tmp
