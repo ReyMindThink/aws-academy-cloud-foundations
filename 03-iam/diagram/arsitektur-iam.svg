@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="960" height="500" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Lab 1: User, Group, dan Policy di IAM</text>
+
+  <text x="115" y="78" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">USER</text>
+  <text x="345" y="78" text-anchor="middle" font-size="14" font-weight="700" fill="#6d28d9">GROUP</text>
+  <text x="600" y="78" text-anchor="middle" font-size="14" font-weight="700" fill="#c2410c">POLICY</text>
+  <text x="840" y="78" text-anchor="middle" font-size="14" font-weight="700" fill="#15803d">IZIN YANG DIDAPAT</text>
+
+  <!-- row 1 -->
+  <rect x="40" y="105" width="150" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="115" y="146" text-anchor="middle" font-size="18" font-weight="600" fill="#1e3a8a">user-1</text>
+  <rect x="260" y="105" width="170" height="70" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <text x="345" y="146" text-anchor="middle" font-size="18" font-weight="600" fill="#4c1d95">S3-Support</text>
+  <rect x="500" y="105" width="200" height="70" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="600" y="136" text-anchor="middle" font-size="15" font-weight="600" fill="#7c2d12">AmazonS3ReadOnlyAccess</text>
+  <text x="600" y="158" text-anchor="middle" font-size="13" fill="#7c2d12">Managed policy</text>
+  <rect x="750" y="105" width="180" height="70" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="840" y="136" text-anchor="middle" font-size="15" font-weight="600" fill="#14532d">S3: lihat dan baca</text>
+  <text x="840" y="158" text-anchor="middle" font-size="13" fill="#14532d">(Get, List)</text>
+
+  <!-- row 2 -->
+  <rect x="40" y="215" width="150" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="115" y="256" text-anchor="middle" font-size="18" font-weight="600" fill="#1e3a8a">user-2</text>
+  <rect x="260" y="215" width="170" height="70" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <text x="345" y="256" text-anchor="middle" font-size="18" font-weight="600" fill="#4c1d95">EC2-Support</text>
+  <rect x="500" y="215" width="200" height="70" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="600" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#7c2d12">AmazonEC2ReadOnlyAccess</text>
+  <text x="600" y="268" text-anchor="middle" font-size="13" fill="#7c2d12">Managed policy</text>
+  <rect x="750" y="215" width="180" height="70" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="840" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#14532d">EC2: hanya lihat</text>
+  <text x="840" y="268" text-anchor="middle" font-size="13" fill="#14532d">(Describe)</text>
+
+  <!-- row 3 -->
+  <rect x="40" y="325" width="150" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="115" y="366" text-anchor="middle" font-size="18" font-weight="600" fill="#1e3a8a">user-3</text>
+  <rect x="260" y="325" width="170" height="70" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <text x="345" y="366" text-anchor="middle" font-size="18" font-weight="600" fill="#4c1d95">EC2-Admin</text>
+  <rect x="500" y="325" width="200" height="70" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+  <text x="600" y="356" text-anchor="middle" font-size="15" font-weight="600" fill="#713f12">EC2-Admin-Policy</text>
+  <text x="600" y="378" text-anchor="middle" font-size="13" fill="#713f12">Inline policy</text>
+  <rect x="750" y="325" width="180" height="70" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="840" y="356" text-anchor="middle" font-size="15" font-weight="600" fill="#14532d">EC2: lihat, Start,</text>
+  <text x="840" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#14532d">dan Stop</text>
+
+  <!-- arrows -->
+  <g stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="190" y1="140" x2="258" y2="140"/><line x1="430" y1="140" x2="498" y2="140"/><line x1="700" y1="140" x2="748" y2="140"/>
+    <line x1="190" y1="250" x2="258" y2="250"/><line x1="430" y1="250" x2="498" y2="250"/><line x1="700" y1="250" x2="748" y2="250"/>
+    <line x1="190" y1="360" x2="258" y2="360"/><line x1="430" y1="360" x2="498" y2="360"/><line x1="700" y1="360" x2="748" y2="360"/>
+  </g>
+
+  <text x="480" y="440" text-anchor="middle" font-size="14" fill="#374151">Cara membaca: user tidak punya izin sendiri. Izin datang dari group tempat user menjadi anggota,</text>
+  <text x="480" y="462" text-anchor="middle" font-size="14" fill="#374151">dan group mendapat izin dari policy. Tanpa group, user tidak bisa apa-apa (default deny).</text>
+</svg>
