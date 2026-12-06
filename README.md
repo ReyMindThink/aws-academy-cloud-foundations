@@ -14,7 +14,7 @@ Semua screenshot sudah disamarkan (account ID, email, alamat IP, dan data akun l
 | 04  | [Lab 2 - Membangun VPC dan Meluncurkan Server Web](04-vpc-web-server) | Selesai, skor 30/30 |
 | 05  | [Lab 3 - Pengantar Amazon EC2](05-ec2)                                | Selesai, skor 25/25 |
 | 06  | [Lab 4 - Bekerja dengan EBS](06-ebs)                                  | Selesai, skor 25/25 |
-| -   | Lab 5 - Membangun Server Database                                     | Belum               |
+| 07  | [Lab 5 - Membangun Server Database](07-rds-database)                  | Selesai, skor 20/20 |
 | -   | Lab 6 - Menskalakan dan Menyeimbangkan Beban Arsitektur               | Belum               |
 
 ## Struktur folder tiap lab
