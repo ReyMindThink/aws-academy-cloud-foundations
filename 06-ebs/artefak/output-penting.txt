@@ -1,0 +1,20 @@
+# Output penting dari terminal (hostname dan alamat IP sengaja tidak dicantumkan)
+
+## df -h sesudah My Volume di-mount
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/xvda1      8.0G  1.5G  6.5G  19% /
+/dev/xvda128     10M  1.3M  8.7M  13% /boot/efi
+/dev/xvdb       975M   60K  924M   1% /mnt/data-store
+
+## cat /mnt/data-store/file.txt
+some text has been written
+
+## ls /mnt/data-store/ setelah file dihapus
+lost+found
+
+## df -h setelah Restored Volume di-mount
+/dev/xvdb       975M   60K  924M   1% /mnt/data-store
+/dev/xvdc       975M   64K  924M   1% /mnt/data-store2
+
+## ls /mnt/data-store2/ (file pulih dari snapshot)
+file.txt  lost+found

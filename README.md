@@ -13,7 +13,7 @@ Semua screenshot sudah disamarkan (account ID, email, alamat IP, dan data akun l
 | 03  | [Lab 1 - Pengenalan AWS IAM](03-iam)                       | Selesai, skor 40/40 |
 | -   | Lab 2 - Membangun VPC dan Meluncurkan Server Web           | Belum               |
 | -   | Lab 3 - Pengantar Amazon EC2                               | Belum               |
-| -   | Lab 4 - Bekerja dengan EBS                                 | Belum               |
+| 06 | [Lab 4 - Bekerja dengan EBS](06-ebs) | Selesai, skor 25/25 |
 | -   | Lab 5 - Membangun Server Database                          | Belum               |
 | -   | Lab 6 - Menskalakan dan Menyeimbangkan Beban Arsitektur    | Belum               |
 
