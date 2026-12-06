@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#444" stroke-width="1.6"/></marker></defs>
+<rect width="720" height="440" fill="#ffffff"/>
+<rect x="20" y="64" width="680" height="360" rx="12" fill="none" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="34" y="86" font-size="14" font-weight="bold" fill="#111">Lab VPC - 10.0.0.0/16 (us-east-1)</text>
+<rect x="300" y="8" width="120" height="36" rx="8" fill="#f1efe8" stroke="#5f5e5a"/>
+<text x="360" y="31" font-size="14" font-weight="bold" fill="#2c2c2a" text-anchor="middle">Internet</text>
+<rect x="40" y="98" width="310" height="98" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+<rect x="370" y="98" width="310" height="98" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="52" y="184" font-size="12" fill="#334155">Public Subnet 1 - 10.0.0.0/24 (AZ a)</text>
+<text x="668" y="184" font-size="12" fill="#334155" text-anchor="end">Public Subnet 2 - 10.0.2.0/24 (AZ b)</text>
+<rect x="52" y="116" width="120" height="40" rx="8" fill="#f1efe8" stroke="#5f5e5a"/>
+<text x="112" y="141" font-size="13" font-weight="bold" fill="#2c2c2a" text-anchor="middle">NAT gateway</text>
+<rect x="245" y="112" width="230" height="48" rx="8" fill="#eeedfe" stroke="#534ab7"/>
+<text x="360" y="132" font-size="14" font-weight="bold" fill="#3c3489" text-anchor="middle">LabELB (ALB)</text>
+<text x="360" y="150" font-size="12" fill="#534ab7" text-anchor="middle">HTTP:80 ke LabGroup</text>
+<rect x="40" y="212" width="310" height="196" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+<rect x="370" y="212" width="310" height="196" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="52" y="398" font-size="12" fill="#334155">Private Subnet 1 - 10.0.1.0/24 (AZ a)</text>
+<text x="668" y="398" font-size="12" fill="#334155" text-anchor="end">Private Subnet 2 - 10.0.3.0/24 (AZ b)</text>
+<rect x="48" y="228" width="624" height="112" rx="8" fill="none" stroke="#ba7517" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="360" y="358" font-size="12" fill="#854f0b" text-anchor="middle">Lab Auto Scaling Group - min 2, desired 2, max 6</text>
+<rect x="64" y="244" width="262" height="60" rx="8" fill="#e1f5ee" stroke="#0f6e56"/>
+<text x="195" y="270" font-size="14" font-weight="bold" fill="#085041" text-anchor="middle">Lab Instance</text>
+<text x="195" y="289" font-size="12" fill="#0f6e56" text-anchor="middle">t2.micro dari WebServerAMI</text>
+<rect x="394" y="244" width="262" height="60" rx="8" fill="#e1f5ee" stroke="#0f6e56"/>
+<text x="525" y="270" font-size="14" font-weight="bold" fill="#085041" text-anchor="middle">Lab Instance</text>
+<text x="525" y="289" font-size="12" fill="#0f6e56" text-anchor="middle">t2.micro dari WebServerAMI</text>
+<line x1="360" y1="44" x2="360" y2="109" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="300" y1="161" x2="230" y2="240" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="420" y1="161" x2="490" y2="240" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+</svg>
