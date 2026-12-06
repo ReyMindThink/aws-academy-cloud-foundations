@@ -9,7 +9,7 @@ Semua screenshot sudah disamarkan (account ID, email, alamat IP, dan data akun l
 | No | Lab | Status |
 |----|-----|--------|
 | 01 | [Aktivitas - AWS Elastic Beanstalk](01-elastic-beanstalk/) | Selesai, skor 25/25 |
-| - | Aktivitas - AWS Lambda | Belum |
+| 02 | [Aktivitas - AWS Lambda](https://github.com/ReyMindThink/aws-academy-cloud-foundations/blob/main/02-aws-lambda) | Selesai, skor 20/20 |
 | - | Lab 1 - Pengenalan AWS IAM | Belum |
 | - | Lab 2 - Membangun VPC dan Meluncurkan Server Web | Belum |
 | - | Lab 3 - Pengantar Amazon EC2 | Belum |
